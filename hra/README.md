@@ -34,7 +34,3 @@ Obrázky jsou ve složce img/.
 | :--- | :--- | :--- |
 | (žádné externí obrázky) | - | - |
 
-## 4. Zdroje
-
-* **Návody, kód:** Dokumentace Bootstrap, materiály z předmětů
-* **AI nástroje (který a s čím pomohl):** Gemini – pomoc s formulací zadání a strukturou README
