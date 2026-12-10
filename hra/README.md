@@ -1,6 +1,6 @@
 # Reakční hra
 
-Autor: [Tvé jméno]
+Autor: Vojtěch Vopravil
 
 ## 1. Herní logika
 
