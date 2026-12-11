@@ -30,7 +30,4 @@ Rozložení prvků na stránce a jejich responzivní chování:
 
 Obrázky jsou uloženy ve složce projektu.
 
-| Soubor | Co to je |
-| :--- | :--- |
-| `wireframe-desktop.jpg` | Drátěný model (wireframe) rozložení stránky pro desktop |
-| `wireframe-mobil.jpg` | Drátěný model (wireframe) responzivního rozložení pro mobil |
+
