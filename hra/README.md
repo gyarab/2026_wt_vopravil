@@ -21,16 +21,16 @@ Rozložení prvků na stránce a jejich responzivní chování:
 - **Mobil:** Horní navbar se na menších displejích sbalí do rozbalovacího hamburger menu a rozvržení herního boxu i statistických karet se poskládá pod sebe na užší displej bez vodorovného posuvníku.
 
 ### Wireframe – desktop
-![Wireframe desktop](img/wireframe-desktop.jpg)
+![Wireframe desktop](wireframe-desktop.jpg)
 
 ### Wireframe – mobil
-![Wireframe mobil](img/wireframe-mobil.jpg)
+![Wireframe mobil](wireframe-mobil.jpg)
 
 ## 3. Assets
 
-Obrázky jsou uloženy ve složce `img/`.
+Obrázky jsou uloženy ve složce projektu.
 
 | Soubor | Co to je |
 | :--- | :--- |
-| `img/wireframe-desktop.jpg` | Drátěný model (wireframe) rozložení stránky pro desktop |
-| `img/wireframe-mobil.jpg` | Drátěný model (wireframe) responzivního rozložení pro mobil |
+| `wireframe-desktop.jpg` | Drátěný model (wireframe) rozložení stránky pro desktop |
+| `wireframe-mobil.jpg` | Drátěný model (wireframe) responzivního rozložení pro mobil |
